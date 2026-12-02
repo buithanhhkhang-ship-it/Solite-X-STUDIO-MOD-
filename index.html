@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>SHOP THANH KHANG | @ThanhKhang1372009</title>
+    <link rel="icon" type="image/jpeg" href="https://cdn.upanhlaylink.com/i/x0x34g0Q.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * {
@@ -302,6 +303,138 @@
             from { transform: translateY(-20px) rotate(0deg) scale(1); opacity: 0.6; }
             to { transform: translateY(105vh) rotate(720deg) scale(0.3); opacity: 0; }
         }
+
+        /* ===== BONG BÓNG CHAT LIÊN HỆ ===== */
+        .contact-bubble {
+            position: fixed;
+            bottom: 24px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #2a2a2a, #404040);
+            border: 2px solid #666;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            cursor: pointer;
+            z-index: 99999;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 255, 255, 0.1);
+            animation: bubblePulse 2s ease-in-out infinite;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-bubble:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 255, 255, 0.2);
+        }
+
+        @keyframes bubblePulse {
+            0%, 100% {
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 0 0 rgba(255, 255, 255, 0.2);
+            }
+            50% {
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 0 12px rgba(255, 255, 255, 0);
+            }
+        }
+
+        .contact-tab {
+            position: fixed;
+            bottom: 95px;
+            right: 20px;
+            width: 280px;
+            background: #1a1a1a;
+            border: 1px solid #3a3a3a;
+            border-radius: 16px;
+            padding: 16px;
+            z-index: 99998;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            animation: tabSlideIn 0.25s ease;
+        }
+
+        .contact-tab.show {
+            display: flex;
+        }
+
+        @keyframes tabSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .contact-tab-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .contact-tab-header h4 {
+            font-size: 14px;
+            color: #e5e5e5;
+            font-weight: 600;
+        }
+
+        .contact-tab-close {
+            background: none;
+            border: none;
+            color: #888;
+            font-size: 20px;
+            cursor: pointer;
+            line-height: 1;
+            padding: 0 4px;
+            transition: color 0.2s;
+        }
+
+        .contact-tab-close:hover {
+            color: #fff;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 12px;
+            background: #222;
+            border: 1px solid #333;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #ddd;
+            font-size: 13px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .contact-link:hover {
+            background: #2a2a2a;
+            border-color: #555;
+            transform: translateX(3px);
+        }
+
+        .contact-link .icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .icon-tg { background: #229ED9; }
+        .icon-zalo { background: #0068FF; }
+        .icon-tiktok { background: #000; border: 1px solid #25F4EE; }
     </style>
 </head>
 <body>
@@ -311,20 +444,20 @@
     <div class="header">
         <img class="header-banner" src="https://cdn.upanhlaylink.com/i/vTgaSSfb.jpg" alt="Banner">
         <img class="avatar" src="https://cdn.upanhlaylink.com/i/x0x34g0Q.jpg" alt="Avatar">
-        <h1>WED CHƯA DÙNG DC ĐAG FIX LỖI/h1>
+        <h1>SHOP THANH KHANG</h1>
         <div class="ai-header">
             <span class="ai-pulse"></span>
-            <span class="ai-chip">🤖 Telegram @ThanhKhang1372009</span>
+            <span class="ai-chip">🤖 ADMIN ĐANG CẬP NHẬT NHIỀU MOD NEW </span>
             <span class="ai-pulse"></span>
         </div>
-        <p>WED SHARE MOD SKIN FREE FIRE OB54 NEW 🔥</p>
+        <p>VƯỢT 1 LINK CÓ FILE MOD VIPPRO</p>
         <div class="ai-suggestion">
-            💡 <strong>Gợi ý:</strong> Nhấn vào ảnh mod để tải
+            💡 <strong>Gợi ý:</strong> NHẤN VÀO ẢNH ĐỂ TẢI
         </div>
     </div>
 
     <div class="update-status">
-        ⚡ Cập Nhật New <span> OB54 </span>
+        🌟 BẢN CẬP NHẬT MỚI CHO 🌟<span> FREE FIRE VN 🌟</span>
     </div>
 
     <div class="section-title">
@@ -336,45 +469,45 @@
     <div id="modSection" class="mod-grid">
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_20260819f0f519c2412a4eefd3afd3bc65e60685.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4sub.com/ZtOpTgL4H6')">
-            <h3>APP MOD V13.0</h3>
+            <img src="https://cdn.upanhlaylink.com/i/KoqyklVk.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/xVS20q')">
+            <h3>NHAN VAT IGNIS</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_2026071738bdab67c9d4694360162b7f8097b609.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://shop.honghac86.com/')">
-            <h3>SHOP MAY AO GENPLAY</h3>
+            <img src="https://cdn.upanhlaylink.com/i/xedxMwZz.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/J806W')">
+            <h3>SUNG M1887</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_202607180ce25555f17b3e88d649e701838033d0.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/bKMRhHW')">
-            <h3>MOD HANH DONG SANH FFTH</h3>
+            <img src="https://cdn.upanhlaylink.com/i/mY9StlTT.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.org/qSyTO2')">
+            <h3>SUNG M590</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_20260720ce1c0cf0ff455df8200262972d847a67.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/CLniBIy')">
-            <h3>MOD HANH DONG SANH FFTH</h3>
+            <img src="https://cdn.upanhlaylink.com/i/wlmjhDmn.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.org/acJnH')">
+            <h3>SUNG AWM</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_20260720606f65daf5111a7da813d5b57b421430.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/rv0bMcIE')">
-            <h3>MOD HANH DONG SANH FFTH</h3>
+            <img src="https://cdn.upanhlaylink.com/i/L7YRMDs5.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.org/JsxpNL')">
+            <h3>NHAN VAT IGNIS</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_20260719c01ce7e0f7f4c5faf7fff4b9753e1881.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/F97R7xJ4')">
-            <h3>MOD HANH DONG SANH</h3>
+            <img src="https://cdn.upanhlaylink.com/i/zCpfxC8I.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.org/dz3pS')">
+            <h3>NHAN VAT ALOK</h3>
         </div>
 
         <div class="mod-card">
-            <img src="https://sf-static.upanhlaylink.com/img/image_2026071855164366362a2d5b3e8b04a7c11b0898.jpg" 
-                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.org/Mi4tHTKA')">
-            <h3>MOD BOM KEO</h3>
+            <img src="https://cdn.upanhlaylink.com/i/Jjb9afyv.jpg" 
+                 onclick="openModPreview(this.src, this.parentElement.querySelector('h3').textContent, 'https://link4m.net/k6AfRTPS')">
+            <h3>NHAN VAT IGNIS</h3>
         </div>
 
     </div>
@@ -390,6 +523,31 @@
         <a id="modPreviewNormal" class="mod-preview-btn mod-preview-normal" target="_blank">🟢 Tải Free Fire VN</a>
         <button id="modPreviewCloseBtn" class="mod-preview-btn mod-preview-max" onclick="closeModPreview()">🔴 Đóng</button>
     </div>
+</div>
+
+<!-- Bong bóng chat liên hệ -->
+<div class="contact-bubble" onclick="toggleContactTab()">💬</div>
+
+<div class="contact-tab" id="contactTab">
+    <div class="contact-tab-header">
+        <h4>📬 Liên hệ hỗ trợ</h4>
+        <button class="contact-tab-close" onclick="toggleContactTab()">✕</button>
+    </div>
+
+    <a class="contact-link" href="https://t.me/ThanhKhang1372009" target="_blank" rel="noopener">
+        <div class="icon icon-tg">✈️</div>
+        <span>Telegram</span>
+    </a>
+
+    <a class="contact-link" href="https://zalo.me/0832820239" target="_blank" rel="noopener">
+        <div class="icon icon-zalo">💬</div>
+        <span>Zalo</span>
+    </a>
+
+    <a class="contact-link" href="https://www.tiktok.com/@thanhkhangmlbb?_r=1&_t=ZS-9BtYpiS5XJS" target="_blank" rel="noopener">
+        <div class="icon icon-tiktok">🎵</div>
+        <span>TikTok</span>
+    </a>
 </div>
 
 <script>
@@ -422,6 +580,21 @@
         var modPreviewPopup = document.getElementById('modPreviewPopup');
         if (event.target === modPreviewPopup) {
             closeModPreview();
+        }
+    });
+
+    // Bong bóng chat liên hệ
+    function toggleContactTab() {
+        const tab = document.getElementById('contactTab');
+        tab.classList.toggle('show');
+    }
+
+    // Bấm ra ngoài để đóng tab liên hệ
+    document.addEventListener('click', function(event) {
+        const tab = document.getElementById('contactTab');
+        const bubble = document.querySelector('.contact-bubble');
+        if (!tab.contains(event.target) && !bubble.contains(event.target)) {
+            tab.classList.remove('show');
         }
     });
 </script>
